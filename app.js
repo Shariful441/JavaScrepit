@@ -27,13 +27,16 @@ boxes.forEach((box) => {
     box.addEventListener("click", () =>{
        if (turnO) {
         box.innerText = "O";
+         box.classList.add("o");
         turnO = false;
        } else {
         box.innerText ="X";
+       box.classList.add("x");
         turnO = true;
        }
        box.disabled = true;
        checkWinner();
+    
     });
 });
 
@@ -66,6 +69,8 @@ const checkWinner = () => {
     }
 
 };
+
+
 
 newGameBtn.addEventListener("click", resetGame);
 resetBtn.addEventListener("click", resetGame);

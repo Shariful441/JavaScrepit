@@ -30,9 +30,13 @@ body {
     border: none;
     box-shadow: 0 0 1rem rgba(0,0,0,0.3);
     font-size: 8vmin;
-    color: rgb(241, 81, 81);
+    /* color: rgb(230, 55, 55); */
+   
     background-color: blanchedalmond;
 }
+.box.x { color: red; }
+.box.o { color: #00ff4c; }
+
 #reset-btn {
     padding: 1rem;
     font-size: 1.25rem;
